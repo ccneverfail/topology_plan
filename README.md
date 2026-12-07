@@ -1,8 +1,12 @@
+
+
+
+
 # Dynamic Topology Planning in Multi-Layered Satellite Networks
 
 This project implements dynamic topology planning in multi-layered satellite networks. It includes STK access export, visibility matrix construction, candidate and fixed-backbone construction, learned scorers, constrained topology decoding, training, and evaluation.
 
-https://github.com/user-attachments/assets/0f92ca61-23d6-422a-b5f7-966f74158fef
+https://github.com/user-attachments/assets/08b9cc45-2ccd-490a-8747-876a77211d2a
 
 ## Simulation inputs
 
