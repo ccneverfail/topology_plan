@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+/runs/
+/data/cache/
+/data/access_data/
+/data/*.npy
+/data/sat_position_data*.json
