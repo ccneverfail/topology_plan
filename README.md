@@ -34,14 +34,6 @@ python stk_visibility.py --scenario path/to/TestSAGIN.sc --stk-objects-dll "path
 python build_visibility.py --data data --out data/vis_matrix_all_1.npy
 ```
 
-To analyze GEO–GEO visibility, run the exporter with `--kinds GEO-GEO`. It computes STK access for all 15 unordered pairs of the six GEO satellites and writes `data/access_data/access_geo_geo.json`. To merge those observed intervals into a separate matrix, run:
-
-```sh
-python build_visibility.py --data data --include-geo-geo --out data/vis_matrix_with_geo_geo.npy
-```
-
-The reference experiments use the original five access exports. The separate GEO-inclusive matrix is for additional analysis.
-
 On the archived scenario, the exported positions matched all 720 satellite tracks in the experiment data, and the matrix rebuilt from the five archived access files matched the experiment matrix byte for byte. A separate STK export found 12 of 15 GEO pairs visible over the full analysis interval, including all six neighboring pairs of the cyclic GEO ordering.
 
 To review the exported intervals, use the visibility analyzer. Its default output has one row per visible pair. Add `--windows` to export the start and end of every window for a Gantt chart.
